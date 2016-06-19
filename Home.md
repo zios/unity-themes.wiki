@@ -1,4 +1,3 @@
-Welcome to the unity-themes wiki!
 <h2>Description <sup><em>(What is this?)</em></sup></h2>
 This addon provides the Unity Editor with adjustable, hot-swappable GUI themes across all elements using native and custom data formats.
 
